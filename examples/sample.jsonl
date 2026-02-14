@@ -1,0 +1,10 @@
+{"id": "1", "title": "Introduction to MCP", "author": "Alice", "score": 85, "tags": "mcp,intro", "body": "The Model Context Protocol defines how AI models interact with external tools and data sources."}
+{"id": "2", "title": "Token Budgets in Practice", "author": "Bob", "score": 92, "tags": "tokens,budget", "body": "Controlling how many tokens a tool response consumes is critical for multi-step agent workflows."}
+{"id": "3", "title": "TSV vs JSON for LLMs", "author": "Alice", "score": 78, "tags": "tsv,json,format", "body": "Tab-separated values use 2-3x fewer tokens than equivalent JSON, making TSV ideal for large result sets."}
+{"id": "4", "title": "Snapshot Diffing Strategies", "author": "Charlie", "score": 88, "tags": "snapshots,diff", "body": "Delta-first design means agents ask what changed instead of re-reading entire datasets."}
+{"id": "5", "title": "Cursor Pagination Deep Dive", "author": "Bob", "score": 95, "tags": "cursor,pagination", "body": "HMAC-signed cursors let the server control page size while preventing client-side tampering."}
+{"id": "6", "title": "SQLite for MCP Servers", "author": "Charlie", "score": 70, "tags": "sqlite,storage", "body": "SQLite with WAL mode provides reliable single-file storage suitable for constrained VPS deployments."}
+{"id": "7", "title": "Full-Text Search with FTS5", "author": "Alice", "score": 82, "tags": "fts,search", "body": "FTS5 enables fast text search across ingested datasets without external dependencies."}
+{"id": "8", "title": "Building Fat Tools", "author": "Bob", "score": 90, "tags": "tools,design", "body": "Fewer tools with more actions reduces the cognitive load on the model and keeps the tool manifest small."}
+{"id": "9", "title": "Export Formats Compared", "author": "Charlie", "score": 75, "tags": "export,markdown,yaml", "body": "TSV is default for data; Markdown report tables work well for human-readable summaries."}
+{"id": "10", "title": "Security Boundaries in MCP", "author": "Alice", "score": 91, "tags": "security,mcp", "body": "An MCP server must not provide shell access, arbitrary file reads, or unbounded network fetch."}
